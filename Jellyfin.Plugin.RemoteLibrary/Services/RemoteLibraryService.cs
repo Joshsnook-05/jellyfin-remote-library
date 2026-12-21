@@ -421,7 +421,16 @@ public sealed partial class RemoteLibraryService
                             {
                                 continue;
                             }
+                            // Remotes that keep each episode in its own release folder give
+                            // every episode a different hidden SeriesId, while Items?IncludeItemTypes=Series
+                            // lists only one of them. Fall back to the series name so those
+                            // episodes join the listed show instead of creating a yearless duplicate.
                             seriesById.TryGetValue(episode.SeriesId ?? string.Empty, out var series);
+                            if (series is null && !string.IsNullOrWhiteSpace(episode.SeriesName))
+                            {
+                                seriesByName.TryGetValue(SeriesLookupKey(episode.SeriesName), out series);
+                            }
+
                             ProcessEpisode(episode, series, serverConfig, sourceLabel, fromCalendar: false);
                         }
                     }

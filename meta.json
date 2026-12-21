@@ -1,14 +1,14 @@
 {
   "category": "General",
-  "changelog": "Fix web login failures by keeping the playback-source request interceptor away from anonymous authentication requests.",
+  "changelog": "Stop shows appearing twice when the remote server gives episodes of the same show different series ids (one release folder per episode): episodes now fall back to the series name, as the calendar sync already did.",
   "description": "Synchronize and stream libraries from multiple remote Jellyfin servers without downloading their media.",
   "guid": "5bfb2af8-3575-4d2f-9041-621588e13bfa",
   "name": "Remote Library",
   "overview": "Multi-server remote Jellyfin library pointers with local-first deduplication.",
   "owner": "Josh Snook",
   "targetAbi": "12.1.0.0",
-  "timestamp": "2026-11-09T22:10:00.0000000Z",
-  "version": "1.0.14",
+  "timestamp": "2026-12-21T03:00:00.0000000Z",
+  "version": "1.0.15",
   "status": "Active",
   "autoUpdate": true,
   "assemblies": [
