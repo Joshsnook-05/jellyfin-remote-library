@@ -136,6 +136,9 @@
             </code>
             </remarks>
         </member>
+        <member name="T:Jellyfin.Plugin.RemoteLibrary.Services.RemoteLibraryStartupSyncService">
+            <summary>Runs one media reconciliation after Jellyfin starts, including after plugin upgrades.</summary>
+        </member>
         <member name="T:Jellyfin.Plugin.RemoteLibrary.Services.RemoteLibraryUiStartupFilter">
             <summary>Injects the bundled Enhanced compatibility bridge into Jellyfin Web.</summary>
         </member>
